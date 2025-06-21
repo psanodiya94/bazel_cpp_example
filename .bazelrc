@@ -1,0 +1,19 @@
+# Use C++17 standard
+
+build --cxxopt=-std=c++17
+build --host_cxxopt=-std=c++17
+build --copt=-Wall
+build --copt=-Wextra
+
+build:opt --copt=-O2
+build:opt --copt=-DNDEBUG
+
+build:dbg --copt=-g
+build:dbg --copt=-O0
+
+# AddressSanitizer configuration
+build:asan --copt=-fsanitize=address
+build:asan --copt=-O1
+build:asan --copt=-g
+build:asan --copt=-fno-omit-frame-pointer
+build:asan --linkopt=-fsanitize=address

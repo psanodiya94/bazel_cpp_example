@@ -1,0 +1,24 @@
+# Bazel output directories
+bazel-*
+bazel-bin/
+bazel-out/
+bazel-testlogs/
+bazel-workspace/
+
+# Symlink to output directory
+bazel-out
+
+# Build working directory
+bazel-workspace
+
+# Bazel's user-specific cache directory
+~/.cache/bazel
+
+# Build artifacts
+*.o
+*.a
+*.so
+
+# CLion and VSCode project files (optional)
+.idea/
+.vscode/
