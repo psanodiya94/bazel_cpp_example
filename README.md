@@ -473,3 +473,7 @@ bazel build --config=asan //:main
 # Run to detect memory issues
 bazel run --config=asan //:main
 ```
+
+## Author
+
+Created and maintained by [Pradumn Sanodiya](https://github.com/psanodiya94).
